@@ -1,5 +1,4 @@
 <?php
-// Repository/UserRepository.php
 
 require_once __DIR__ . '/AbstractRepository.php';
 require_once __DIR__ . '/../Entity/User.php';
